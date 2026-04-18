@@ -1,0 +1,15 @@
+{
+  "name": "estacao-nova-backend",
+  "version": "1.0.0",
+  "description": "API REST para estação meteorológica IoT",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.11.0"
+  }
+}
